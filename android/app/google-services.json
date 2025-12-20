@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "366293618867",
+    "project_id": "aquaarogya",
+    "storage_bucket": "aquaarogya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366293618867:android:477d662f65b21405fce0c6",
+        "android_client_info": {
+          "package_name": "com.example.newapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC170g5OhaTkaTxy3TBdI_TI5wnEmLY5zc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
